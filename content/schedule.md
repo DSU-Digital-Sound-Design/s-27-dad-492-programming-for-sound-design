@@ -113,13 +113,13 @@ both go into your [plugin portfolio](/assignments/plugin-portfolio/).
 ## 3/10
 - [slides] Allpass filters
 - [lab] **Phaser**
-
-## 3/12
-- [lab] Studio: finish the modulated-delay plugins
 - [project] [Project 2: Hybrid effect](/assignments/project-2-hybrid/) assigned
 
+## 3/12
+- [off] **No class — Spring break** (3/12–3/19)
+
 ## 3/15
-- [off] **No class — Spring break** (3/15–3/19)
+- [off] **No class — Spring break**
 
 ## 3/22
 - [slides] Nonlinear processing: waveshaping, saturation, bitcrushing
@@ -181,5 +181,5 @@ both go into your [plugin portfolio](/assignments/plugin-portfolio/).
 - Final project studio: export, README, and audio demo
 - [due] [Plugin portfolio](/assignments/plugin-portfolio/)
 
-## 5/3
-- [due] [Final project](/assignments/final-project/) presentations at the scheduled final exam time
+## 5/5
+- [due] [Final project](/assignments/final-project/) presentations at the final exam, 8:00–10:00 a.m.

@@ -1,5 +1,8 @@
 # DAD 492: Programming for Sound Design (Spring 2027)
 
+MWF 9:00–9:50 a.m., Tunheim Classroom Building (TCB) 209, January 11 to May 7,
+2027. Final exam: Wednesday, May 5, 8:00–10:00 a.m.
+
 Course site built with Hugo, the [Console theme](https://github.com/DSU-Digital-Sound-Design/t-console-theme)
 for course pages, and [reveal-hugo](https://github.com/dzello/reveal-hugo) for
 lecture decks. Same setup as the Fall 2026 DAD 310 site.
@@ -32,12 +35,12 @@ When a deck or handout exists, link the matching schedule item to it.
 
 ## Still to fill in
 
-- Meeting time, room, and office hours (`hugo.toml`, `content/syllabus.md`)
-- Final exam time once the university schedule is out
+- Office hours (`content/syllabus.md` points to D2L)
 - Signed syllabus PDF
 - AI policy wording (marked TODO in the syllabus)
 - Where portfolios are submitted (marked TODO in the portfolio page)
-- Toolchain install steps for the current plugdata version (marked TODO in the week 1 setup page)
+- Toolchain install and export menu labels, to check against the final plugdata
+  0.9.4 (marked TODO in the week 1 setup and week 5 first export pages)
 
 ## Deploy
 
