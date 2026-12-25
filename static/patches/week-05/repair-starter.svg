@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="1080" height="720" fill="#ffffff"/>
+<rect x="20" y="10" width="1040" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">REPAIR    works in plugdata, won&#x27;t export</text>
+<rect x="20" y="56" width="270" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="20" y="620" width="270" height="24" fill="#6b7280"/><text x="130" y="637.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<rect x="680" y="56" width="380" height="24" fill="#6b7280"/><text x="710" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS</text>
+<rect x="310" y="56" width="350" height="24" fill="#2f9e78"/><text x="340" y="73.0" fill="#fff" font-weight="bold" font-size="14">LFO, scaled to 0..1</text>
+<rect x="680" y="180" width="380" height="24" fill="#2f9e78"/><text x="710" y="197.0" fill="#fff" font-weight="bold" font-size="14">DEPTH, smoothed</text>
+<rect x="310" y="320" width="350" height="24" fill="#2f9e78"/><text x="340" y="337.0" fill="#fff" font-weight="bold" font-size="14">LEFT: 1 - depth x LFO</text>
+<rect x="680" y="320" width="380" height="24" fill="#2f9e78"/><text x="710" y="337.0" fill="#fff" font-weight="bold" font-size="14">RIGHT: the same, with the LFO flipped</text>
+<rect x="20" y="530" width="270" height="24" fill="#2f9e78"/><text x="190" y="547.0" fill="#fff" font-weight="bold" font-size="14">MULTIPLY</text>
+<path d="M323.5 113 C323.5 127 323.5 108 323.5 122" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M323.5 143 C323.5 157 323.5 138 323.5 152" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M323.5 173 C323.5 187 323.5 168 323.5 182" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 237 C693.5 251 693.5 232 693.5 246" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M693.5 267 C693.5 281 693.5 262 693.5 276" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M323.5 203 C323.5 217 323.5 342 323.5 356" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M323.5 377 C323.5 391 323.5 372 323.5 386" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M323.5 407 C323.5 421 323.5 402 323.5 416" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 297 C693.5 311 346.5 342 346.5 356" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M323.5 203 C323.5 217 693.5 342 693.5 356" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 377 C693.5 391 693.5 372 693.5 386" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 407 C693.5 421 693.5 402 693.5 416" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 437 C693.5 451 693.5 432 693.5 446" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 467 C693.5 481 693.5 462 693.5 476" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 297 C693.5 311 716.5 402 716.5 416" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 149 C33.5 163 33.5 556 33.5 570" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 591 C33.5 605 33.5 642 33.5 656" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 149 C33.5 163 133.5 556 133.5 570" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M133.5 591 C133.5 605 102.5 642 102.5 656" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M323.5 437 C323.5 451 56.5 556 56.5 570" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 497 C693.5 511 156.5 556 156.5 570" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<rect x="30" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="107">test sound</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="128" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="143">pd source</text>
+<rect x="30.5" y="147.5" width="6" height="3" fill="#444"/>
+<text x="152" y="102" fill="#333">Outside a DAW,</text>
+<text x="152" y="117" fill="#333">this is your mic.</text>
+<text x="152" y="132" fill="#333">Wear headphones.</text>
+<rect x="30" y="656" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="671">pd output</text>
+<rect x="30.5" y="654.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="654.5" width="6" height="3" fill="#444"/>
+<text x="692" y="106" fill="#333">rate</text>
+<rect x="750" y="92" width="199" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="767.7272727272727" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="957" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="957.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="957.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="692" y="140" fill="#333">depth</text>
+<rect x="750" y="126" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="947.0" y="128" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="144.5" width="6" height="3" fill="#444"/>
+<rect x="959" y="126" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="959.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="959.5" y="145.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="92" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="107">r rate</text>
+<rect x="320.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="122" width="61" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="137">sine~ 1</text>
+<rect x="320.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="374.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="141.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="152" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="167">*~ 0.5</text>
+<rect x="320.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="367.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="171.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="182" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="197">+~ 0.5</text>
+<rect x="320.5" y="180.5" width="6" height="3" fill="#444"/>
+<rect x="367.5" y="180.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="201.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="216" width="90" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="231">param depth</text>
+<rect x="690.5" y="214.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="235.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="246" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="261">pack f 20</text>
+<rect x="690.5" y="244.5" width="6" height="3" fill="#444"/>
+<rect x="759.5" y="244.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="265.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="276" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="291">vline~</text>
+<rect x="690.5" y="274.5" width="6" height="3" fill="#444"/>
+<rect x="714.0" y="274.5" width="6" height="3" fill="#444"/>
+<rect x="737.5" y="274.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="295.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="356" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="371">*~</text>
+<rect x="320.5" y="354.5" width="6" height="3" fill="#444"/>
+<rect x="343.5" y="354.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="375.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="386" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="401">*~ -1</text>
+<rect x="320.5" y="384.5" width="6" height="3" fill="#444"/>
+<rect x="359.5" y="384.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="405.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="416" width="39" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="431">+~ 1</text>
+<rect x="320.5" y="414.5" width="6" height="3" fill="#444"/>
+<rect x="352.5" y="414.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="435.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="356" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="371">*~ -1</text>
+<rect x="690.5" y="354.5" width="6" height="3" fill="#444"/>
+<rect x="729.5" y="354.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="375.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="386" width="39" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="401">+~ 1</text>
+<rect x="690.5" y="384.5" width="6" height="3" fill="#444"/>
+<rect x="722.5" y="384.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="405.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="416" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="431">*~</text>
+<rect x="690.5" y="414.5" width="6" height="3" fill="#444"/>
+<rect x="713.5" y="414.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="435.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="446" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="461">*~ -1</text>
+<rect x="690.5" y="444.5" width="6" height="3" fill="#444"/>
+<rect x="729.5" y="444.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="465.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="476" width="39" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="491">+~ 1</text>
+<rect x="690.5" y="474.5" width="6" height="3" fill="#444"/>
+<rect x="722.5" y="474.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="495.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="570" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="585">*~</text>
+<rect x="30.5" y="568.5" width="6" height="3" fill="#444"/>
+<rect x="53.5" y="568.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="589.5" width="6" height="3" fill="#444"/>
+<rect x="130" y="570" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="135" y="585">*~</text>
+<rect x="130.5" y="568.5" width="6" height="3" fill="#444"/>
+<rect x="153.5" y="568.5" width="6" height="3" fill="#444"/>
+<rect x="130.5" y="589.5" width="6" height="3" fill="#444"/>
+<text x="312" y="574" fill="#333">This autopan already works. Don&#x27;t change how it sounds. Make</text>
+<text x="312" y="589" fill="#333">it export with two knobs, rate and depth.</text>
+</svg>

@@ -26,9 +26,9 @@ theme = ["t-console-theme", "reveal-hugo"]
     code = "DAD 492"
     title = "Programming for Sound Design"
     term = "Spring 2027"
-    meeting = "MWF · time TBA"
+    meeting = "MWF · 9:00–9:50 a.m."
     instructor = "Tate Carson"
-    final = "Finals week, May 3–7 · exact time TBA"
+    final = "Wednesday, May 5 · 8:00–10:00 a.m."
 
   [params.schedule]
     # Monday of week 1. DSU Spring 2027 classes begin Jan 11.
@@ -69,10 +69,10 @@ theme = ["t-console-theme", "reveal-hugo"]
 
   [[params.facts]]
     key = "Meets"
-    value = "MWF · time TBA"
+    value = "MWF · 9:00–9:50 a.m."
   [[params.facts]]
     key = "Room"
-    value = "See D2L"
+    value = "Tunheim Classroom Building (TCB) 209"
   [[params.facts]]
     key = "Instructor"
     value = "Tate Carson"

@@ -4,17 +4,24 @@ summary: "Install everything you need for the semester and check that it works."
 weight: 2
 ---
 
-## 1. Start the Heavy toolchain download
-
-The toolchain is large (around 1.5 GB), so start it first and let it run while
-you do everything else.
-
-<!-- TODO: add the exact menu steps for installing the toolchain in the current plugdata version. -->
-
-## 2. Install plugdata
+## 1. Install plugdata
 
 Download plugdata from [plugdata.org](https://plugdata.org/download.html) and
 install both the standalone app and the plugin formats (VST3, AU on macOS, CLAP).
+
+## 2. Start the Heavy toolchain download
+
+The toolchain turns your patches into plugins. It's a big download, about 1.2 GB
+on Windows and 430 MB on a Mac, so start it now and let it run while you
+do the rest.
+
+1. Open plugdata and make a new patch.
+2. In the main menu, choose **Compile...**. In newer versions it's under **Compiler**.
+3. Click **Download Toolchain**.
+
+On a Mac, if a window asks to install the command line developer tools, say yes.
+
+<!-- TODO: check these labels once plugdata 0.9.4 is final. Read from the 0.9.3 and 0.9.4-test2 source, not clicked through. -->
 
 ## 3. Install REAPER
 

@@ -4,7 +4,7 @@ number: "03"
 weight: 3
 week: 13
 assigned: "2027-04-09"
-due: "2027-05-03"
+due: "2027-05-05"
 summary: "An original effect or instrument, exported, documented, and presented at the final exam."
 tools: ["plugdata", "Heavy", "REAPER"]
 steps:

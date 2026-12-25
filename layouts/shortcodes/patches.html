@@ -1,0 +1,22 @@
+{{- /* List the patches published in static/patches/<dir>, optionally only those
+  whose name starts with a prefix. Shows the picture beside a patch when an
+  .svg of the same name is there too. Lists whatever exists, so releasing a
+  checkpoint is just copying its files in (release.py in the instructor repo).
+
+  Usage: {{< patches dir="week-04" prefix="tremolo-" >}}
+*/ -}}
+{{- $dir := .Get "dir" -}}
+{{- $prefix := .Get "prefix" | default "" -}}
+{{- $path := printf "static/patches/%s" $dir -}}
+{{- if not (os.FileExists $path) }}{{ errorf "patches shortcode: %s does not exist: %s" $path .Position }}{{ end -}}
+<ul class="patch-list">
+{{- range os.ReadDir $path -}}
+  {{- if and (strings.HasSuffix .Name ".pd") (strings.HasPrefix .Name $prefix) }}
+  {{- $svg := replaceRE `\.pd$` ".svg" .Name }}
+  <li><a href="{{ printf "patches/%s/%s" $dir .Name | relURL }}" download>{{ .Name }}</a>
+  {{- if os.FileExists (printf "%s/%s" $path $svg) }}
+    (<a href="{{ printf "patches/%s/%s" $dir $svg | relURL }}">picture</a>)
+  {{- end }}</li>
+  {{- end -}}
+{{- end }}
+</ul>

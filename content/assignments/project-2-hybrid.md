@@ -3,7 +3,7 @@ title: "Hybrid Effect"
 number: "02"
 weight: 2
 week: 9
-assigned: "2027-03-12"
+assigned: "2027-03-10"
 due: "2027-04-09"
 summary: "Combine two or more building blocks (filter, delay, distortion, dynamics) into one original effect."
 tools: ["plugdata", "Heavy", "REAPER"]

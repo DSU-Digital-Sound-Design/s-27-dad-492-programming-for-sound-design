@@ -2,9 +2,6 @@
 title: "Syllabus"
 ---
 
-<!-- TODO: add the signed syllabus PDF as static/syllabus.pdf and link it here
-     with the rel shortcode, as DAD 310's syllabus page does. -->
-
 ## Course
 
 DAD 492 — Topics: Programming for Sound Design. 3 credits. Spring 2027,
@@ -18,7 +15,8 @@ ends with each student designing, exporting, and presenting original plugins.
 
 ## Meetings
 
-Monday, Wednesday, and Friday. Time and room TBA; see D2L.
+Monday, Wednesday, and Friday, 9:00–9:50 a.m., Tunheim Classroom Building (TCB)
+209. January 11 to May 7, 2027.
 
 ## Instructor
 
@@ -28,8 +26,7 @@ Office hours are posted on D2L.
 
 ## Final exam
 
-Finals week, May 3–7; the exact time follows the university final exam
-schedule. You present your final project.
+Wednesday, May 5, 8:00–10:00 a.m. You present your final project.
 
 ## Learning outcomes
 
@@ -73,10 +70,11 @@ Participation 20% · Plugin builds 30% · Projects 1 and 2 30% · Final project 
 
 - **Participation (20%)** — attendance, studio-day work, and feedback when
   classmates play their plugins.
-- **Plugin builds (30%)** — the plugins built in class each week, collected in
-  your [plugin portfolio](/assignments/plugin-portfolio/). Each one is graded
-  complete/incomplete: it loads, it makes sound, and its controls do what they
-  say.
+- **Plugin builds (30%)** — the plugin built in class each week plus a short
+  assignment on the same topic, collected in your
+  [plugin portfolio](/assignments/plugin-portfolio/). Each week is one entry,
+  graded complete/incomplete: the patches load, make sound, and their controls
+  do what they say. Project weeks have no assignment.
 - **Projects 1 and 2 (15% each)** — original plugins you design yourself. See
   [Project 1](/assignments/project-1-modulation/) and
   [Project 2](/assignments/project-2-hybrid/).
@@ -113,3 +111,6 @@ submit.
 
 University policies (accessibility, academic integrity, freedom in learning,
 grade appeals, and student support) are in the official syllabus posted on D2L.
+
+<!-- TODO: add the signed syllabus PDF as static/syllabus.pdf and link it here
+     with the rel shortcode, as DAD 310's syllabus page does. -->

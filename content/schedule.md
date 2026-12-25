@@ -4,8 +4,9 @@ layout: schedule
 ---
 
 Mondays introduce the idea, Wednesdays build it, and Fridays are studio days
-for finishing, extending, and playing each other's plugins. Every plugin you
-build in class goes into your [plugin portfolio](/assignments/plugin-portfolio/).
+for finishing, extending, and playing each other's plugins. Most weeks end with
+a short assignment, due the next class day. The class build and the assignment
+both go into your [plugin portfolio](/assignments/plugin-portfolio/).
 
 ## 1/11
 - Class introductions
@@ -18,7 +19,8 @@ build in class goes into your [plugin portfolio](/assignments/plugin-portfolio/)
   - The toolchain download is large. Start it at the beginning of class.
 
 ## 1/15
-- [lab] First patch: a sine wave with a volume control, inside REAPER
+- [lab] [**First patch**](/lectures/week-1/first-patch/): a sine wave with a volume knob, inside REAPER
+- [lab] Start [beats](/lectures/week-1/beats/)
 ### homework
 - [watch] [Sound Codex plugdata tutorials](https://youtube.com/playlist?list=PLZYD2Edyty0BfJ1RAH2heamjJGVj0TEau), the first few videos
 - [reading] Kreidler, [*Loadbang*](http://www.pd-tutorial.com/english/index.html), the opening chapters on Pd basics
@@ -27,40 +29,46 @@ build in class goes into your [plugin portfolio](/assignments/plugin-portfolio/)
 - [off] **No class — Martin Luther King Jr. Day**
 
 ## 1/20
-- [slides] Messages and signals: hot and cold inlets, `[trigger]`, math objects
-- [lab] **Utility plugin**: gain, pan, phase flip, mono
-  - Expose each knob to the DAW with `[param]`
+- [due] [Beats](/lectures/week-1/beats/), before class
+- [slides] [Messages and signals](/lectures/week-2/messages-and-signals/): hot and cold inlets, `[trigger]`
+- [lab] [**Utility plugin**](/lectures/week-2/utility/): gain and phase flip
 
 ## 1/22
-- [lab] Finish the utility plugin and automate it in REAPER
+- [lab] [Utility plugin](/lectures/week-2/utility/): mono and pan, then automate it in REAPER
+- [lab] Start [width](/lectures/week-2/width/)
 
 ## 1/25
-- [slides] Digital audio: samples, sample rate, amplitude and dB, clipping
+- [due] [Width](/lectures/week-2/width/), before class
+- [slides] [Digital audio](/lectures/week-3/digital-audio/): samples, sample rate, amplitude and dB, clipping
 - [reading] Puckette, [*Theory and Technique of Electronic Music*](https://msp.ucsd.edu/techniques.htm), ch. 1
 
 ## 1/27
-- [lab] **Meter and trim**: measure level with `[env~]`, then trim to a target
+- [lab] [**Meter and trim**](/lectures/week-3/meter-and-trim/): measure level with `[env~]`, then trim to a target
 
 ## 1/29
-- [slides] Aliasing: why some sounds fold back
-- [lab] Studio: finish the meter and trim plugin
+- [slides] [Aliasing](/lectures/week-3/aliasing/): why some sounds fold back
+- [lab] Studio: finish the meter and trim plugin, then start the [clip light](/lectures/week-3/clip-light/)
 
 ## 2/1
-- [slides] Oscillators and LFOs: `[osc~]`, `[phasor~]`, rate and depth
+- [due] [Clip light](/lectures/week-3/clip-light/), before class
+- [slides] [Oscillators and LFOs](/lectures/week-4/modulation/): `[osc~]`, rate and depth
 - [reading] Puckette ch. 2
 
 ## 2/3
-- [lab] **Tremolo and autopan**
+- [lab] [**Tremolo and autopan**](/lectures/week-4/tremolo/)
 
 ## 2/5
-- [lab] **Ring modulator**, then trade plugins and play each other's
+- [lab] [**Ring modulator**](/lectures/week-4/ring-modulator/), then trade plugins and play each other's
+- [lab] Start the [chopper](/lectures/week-4/chopper/)
 
 ## 2/8
-- [slides] Compiled Mode and the Heavy compiler: what exports and what doesn't
+- [due] [Chopper](/lectures/week-4/chopper/), before class
+- [slides] [Compiled Mode and the Heavy compiler](/lectures/week-5/compiling/): what exports and what doesn't
   - `[r name @hv_param min max default]` turns a receive into a plugin parameter
 
 ## 2/10
-- [lab] **First export**: compile the tremolo as a VST3/AU and load it in REAPER
+- [lab] [**First export**](/lectures/week-5/first-export/): compile the tremolo as a VST3 and load it in REAPER
+- [lab] Start [repair](/lectures/week-5/repair/)
 
 ## 2/12
 - [lab] Studio: fix export problems
@@ -70,6 +78,7 @@ build in class goes into your [plugin portfolio](/assignments/plugin-portfolio/)
 - [off] **No class — Presidents Day**
 
 ## 2/17
+- [due] [Repair](/lectures/week-5/repair/), before class
 - [slides] Filters I: low-pass, high-pass, band-pass, resonance
 - [reading] Puckette ch. 8
 - [lab] **Auto-wah**: a filter swept by an LFO and an envelope follower
@@ -104,13 +113,13 @@ build in class goes into your [plugin portfolio](/assignments/plugin-portfolio/)
 ## 3/10
 - [slides] Allpass filters
 - [lab] **Phaser**
-
-## 3/12
-- [lab] Studio: finish the modulated-delay plugins
 - [project] [Project 2: Hybrid effect](/assignments/project-2-hybrid/) assigned
 
+## 3/12
+- [off] **No class — Spring break** (3/12–3/19)
+
 ## 3/15
-- [off] **No class — Spring break** (3/15–3/19)
+- [off] **No class — Spring break**
 
 ## 3/22
 - [slides] Nonlinear processing: waveshaping, saturation, bitcrushing
@@ -172,5 +181,5 @@ build in class goes into your [plugin portfolio](/assignments/plugin-portfolio/)
 - Final project studio: export, README, and audio demo
 - [due] [Plugin portfolio](/assignments/plugin-portfolio/)
 
-## 5/3
-- [due] [Final project](/assignments/final-project/) presentations at the scheduled final exam time
+## 5/5
+- [due] [Final project](/assignments/final-project/) presentations at the final exam, 8:00–10:00 a.m.
