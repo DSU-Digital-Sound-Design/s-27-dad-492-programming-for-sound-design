@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 750" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="1080" height="750" fill="#ffffff"/>
+<rect x="20" y="10" width="1040" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">UTILITY    0  start</text>
+<rect x="20" y="56" width="510" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="20" y="146" width="510" height="24" fill="#2f9e78"/><text x="220" y="163.0" fill="#fff" font-weight="bold" font-size="14">1  GAIN, in dB</text>
+<rect x="20" y="396" width="510" height="24" fill="#2f9e78"/><text x="220" y="413.0" fill="#fff" font-weight="bold" font-size="14">2  FLIP: left side upside down</text>
+<rect x="20" y="640" width="510" height="24" fill="#6b7280"/><text x="220" y="657.0" fill="#fff" font-weight="bold" font-size="14">TO THE NEXT COLUMN (given)</text>
+<rect x="550" y="56" width="510" height="24" fill="#6b7280"/><text x="580" y="73.0" fill="#fff" font-weight="bold" font-size="14">FROM THE FIRST COLUMN (given)</text>
+<rect x="550" y="146" width="510" height="24" fill="#2f9e78"/><text x="750" y="163.0" fill="#fff" font-weight="bold" font-size="14">3  MONO: both to the middle</text>
+<rect x="550" y="396" width="510" height="24" fill="#2f9e78"/><text x="750" y="413.0" fill="#fff" font-weight="bold" font-size="14">4  PAN: turn down the far side</text>
+<rect x="550" y="660" width="510" height="24" fill="#6b7280"/><text x="750" y="677.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<rect x="40" y="92" width="127" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="45" y="107">pd stereo-source</text>
+<rect x="40.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="160.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="230" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="258" y="107">test: same both sides</text>
+<rect x="230.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="230.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="230" y="116" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="258" y="131">test: different sides</text>
+<rect x="230.5" y="114.5" width="6" height="3" fill="#444"/>
+<rect x="230.5" y="134.5" width="6" height="3" fill="#444"/>
+<text x="402" y="106" fill="#333">Outside a DAW,</text>
+<text x="402" y="121" fill="#333">this is your mic.</text>
+<text x="402" y="136" fill="#333">Wear headphones.</text>
+<text x="252" y="194" fill="#333">gain</text>
+<rect x="310" y="180" width="145" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="427.5" y="182" width="4" height="16" fill="#2f9e78"/>
+<rect x="310.5" y="178.5" width="6" height="3" fill="#444"/>
+<rect x="310.5" y="198.5" width="6" height="3" fill="#444"/>
+<rect x="463" y="180" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="463.5" y="178.5" width="6" height="3" fill="#444"/>
+<rect x="463.5" y="199.5" width="6" height="3" fill="#444"/>
+<rect x="250" y="430" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="278" y="445">flip left</text>
+<rect x="250.5" y="428.5" width="6" height="3" fill="#444"/>
+<rect x="250.5" y="448.5" width="6" height="3" fill="#444"/>
+<rect x="40" y="674" width="61" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="45" y="689">s~ left</text>
+<rect x="40.5" y="672.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="674" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="689">s~ right</text>
+<rect x="150.5" y="672.5" width="6" height="3" fill="#444"/>
+<text x="252" y="688" fill="#333">[s~] and [r~] are a cable you can&#x27;t see</text>
+<rect x="570" y="92" width="61" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="575" y="107">r~ left</text>
+<rect x="570.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="92" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="107">r~ right</text>
+<rect x="690.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="802" y="194" fill="#333">mono</text>
+<rect x="860" y="180" width="131" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="860.0" y="182" width="4" height="16" fill="#2f9e78"/>
+<rect x="860.5" y="178.5" width="6" height="3" fill="#444"/>
+<rect x="860.5" y="198.5" width="6" height="3" fill="#444"/>
+<rect x="999" y="180" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="999.5" y="178.5" width="6" height="3" fill="#444"/>
+<rect x="999.5" y="199.5" width="6" height="3" fill="#444"/>
+<text x="802" y="444" fill="#333">pan</text>
+<rect x="860" y="430" width="131" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="923.5" y="432" width="4" height="16" fill="#2f9e78"/>
+<rect x="860.5" y="428.5" width="6" height="3" fill="#444"/>
+<rect x="860.5" y="448.5" width="6" height="3" fill="#444"/>
+<rect x="999" y="430" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="999.5" y="428.5" width="6" height="3" fill="#444"/>
+<rect x="999.5" y="449.5" width="6" height="3" fill="#444"/>
+<rect x="570" y="696" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="575" y="711">pd output</text>
+<rect x="570.5" y="694.5" width="6" height="3" fill="#444"/>
+<rect x="639.5" y="694.5" width="6" height="3" fill="#444"/>
+</svg>

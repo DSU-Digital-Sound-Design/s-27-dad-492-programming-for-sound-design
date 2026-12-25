@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 800" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="1080" height="800" fill="#ffffff"/>
+<rect x="20" y="10" width="1040" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">CHOPPER    assignment starter</text>
+<rect x="20" y="56" width="270" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="20" y="700" width="270" height="24" fill="#6b7280"/><text x="130" y="717.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<rect x="680" y="56" width="380" height="24" fill="#6b7280"/><text x="710" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS (given)</text>
+<rect x="310" y="56" width="350" height="24" fill="#2f9e78"/><text x="340" y="73.0" fill="#fff" font-weight="bold" font-size="14">A  GATE: cable these in the right order</text>
+<rect x="310" y="336" width="350" height="24" fill="#2f9e78"/><text x="340" y="353.0" fill="#fff" font-weight="bold" font-size="14">B  SMOOTH: add one object</text>
+<rect x="310" y="460" width="750" height="24" fill="#2f9e78"/><text x="340" y="477.0" fill="#fff" font-weight="bold" font-size="14">C  DEPTH: add the math</text>
+<rect x="20" y="590" width="270" height="24" fill="#6b7280"/><text x="50" y="607.0" fill="#fff" font-weight="bold" font-size="14">MULTIPLY (given)</text>
+<path d="M323.5 111 C323.5 125 323.5 106 323.5 120" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M543.5 301 C543.5 315 543.5 296 543.5 310" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M543.5 330 C543.5 344 614.5 296 614.5 310" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M33.5 149 C33.5 163 33.5 648 33.5 662" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 683 C33.5 697 33.5 722 33.5 736" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 683 C33.5 697 102.5 722 102.5 736" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 517 C693.5 531 693.5 514 693.5 528" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M693.5 549 C693.5 563 693.5 546 693.5 560" fill="none" stroke="#555" stroke-width="1.4"/>
+<rect x="30" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="107">test sound</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="128" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="143">pd source</text>
+<rect x="30.5" y="147.5" width="6" height="3" fill="#444"/>
+<text x="152" y="102" fill="#333">Outside a DAW,</text>
+<text x="152" y="117" fill="#333">this is your mic.</text>
+<text x="152" y="132" fill="#333">Wear headphones.</text>
+<rect x="30" y="736" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="751">pd output</text>
+<rect x="30.5" y="734.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="734.5" width="6" height="3" fill="#444"/>
+<text x="692" y="106" fill="#333">rate</text>
+<rect x="750" y="92" width="156" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="784.3225806451613" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="914" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="914.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="914.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="692" y="136" fill="#333">width</text>
+<rect x="750" y="122" width="181" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="838.5" y="124" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="140.5" width="6" height="3" fill="#444"/>
+<rect x="939" y="122" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="939.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="939.5" y="141.5" width="6" height="3" fill="#444"/>
+<text x="692" y="166" fill="#333">smooth</text>
+<rect x="750" y="152" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="756.895" y="154" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="170.5" width="6" height="3" fill="#444"/>
+<rect x="959" y="152" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="959.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="959.5" y="171.5" width="6" height="3" fill="#444"/>
+<text x="692" y="196" fill="#333">depth</text>
+<rect x="750" y="182" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="947.0" y="184" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="180.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="200.5" width="6" height="3" fill="#444"/>
+<rect x="959" y="182" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="959.5" y="180.5" width="6" height="3" fill="#444"/>
+<rect x="959.5" y="201.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="90" width="192" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="105">r rate @hv_param 0.5 16 4</text>
+<rect x="320.5" y="109.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="120" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="135">phasor~ 4</text>
+<rect x="320.5" y="118.5" width="6" height="3" fill="#444"/>
+<rect x="389.5" y="118.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="139.5" width="6" height="3" fill="#444"/>
+<rect x="440" y="190" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="445" y="205">*~ -1</text>
+<rect x="440.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="479.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="440.5" y="209.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="230" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="245">+~ 0.5</text>
+<rect x="320.5" y="228.5" width="6" height="3" fill="#444"/>
+<rect x="367.5" y="228.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="249.5" width="6" height="3" fill="#444"/>
+<rect x="440" y="230" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="445" y="245">*~ 10000</text>
+<rect x="440.5" y="228.5" width="6" height="3" fill="#444"/>
+<rect x="501.5" y="228.5" width="6" height="3" fill="#444"/>
+<rect x="440.5" y="249.5" width="6" height="3" fill="#444"/>
+<rect x="320" y="190" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="205">clip~ 0 1</text>
+<rect x="320.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="355.0" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="389.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="320.5" y="209.5" width="6" height="3" fill="#444"/>
+<rect x="440" y="152" width="236" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="445" y="167">r width @hv_param 0.05 0.95 0.5</text>
+<rect x="440.5" y="171.5" width="6" height="3" fill="#444"/>
+<rect x="540" y="280" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="545" y="295">pd see</text>
+<rect x="540.5" y="278.5" width="6" height="3" fill="#444"/>
+<rect x="540.5" y="299.5" width="6" height="3" fill="#444"/>
+<rect x="540" y="310" width="61" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="540.0" y="312" width="4" height="16" fill="#2f9e78"/>
+<rect x="540.5" y="308.5" width="6" height="3" fill="#444"/>
+<rect x="540.5" y="328.5" width="6" height="3" fill="#444"/>
+<rect x="611" y="310" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="611.5" y="308.5" width="6" height="3" fill="#444"/>
+<rect x="611.5" y="329.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="662" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="677">*~</text>
+<rect x="30.5" y="660.5" width="6" height="3" fill="#444"/>
+<rect x="53.5" y="660.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="681.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="496" width="178" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="511">r depth @hv_param 0 1 1</text>
+<rect x="690.5" y="515.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="528" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="543">pack f 20</text>
+<rect x="690.5" y="526.5" width="6" height="3" fill="#444"/>
+<rect x="759.5" y="526.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="547.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="560" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="575">line~</text>
+<rect x="690.5" y="558.5" width="6" height="3" fill="#444"/>
+<rect x="729.5" y="558.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="579.5" width="6" height="3" fill="#444"/>
+<text x="322" y="286" fill="#333">Goal: 1 while the ramp is</text>
+<text x="322" y="301" fill="#333">below width, 0 after.</text>
+<text x="692" y="354" fill="#333">B hint: a low-pass filter on a control signal</text>
+<text x="692" y="369" fill="#333">rounds off its corners. Read the cutoff from</text>
+<text x="692" y="384" fill="#333">[r smooth @hv_param 5 1005 40].</text>
+<text x="322" y="514" fill="#333">C hint: the class tremolo got QUIET when its</text>
+<text x="322" y="529" fill="#333">LFO was 1 but your gate is LOUD there. What</text>
+<text x="322" y="544" fill="#333">has to happen to the gate first?</text>
+</svg>

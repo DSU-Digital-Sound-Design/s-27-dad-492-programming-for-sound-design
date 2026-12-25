@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="760" height="580" fill="#ffffff"/>
+<rect x="20" y="10" width="720" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">BEATS    assignment starter</text>
+<rect x="400" y="56" width="340" height="24" fill="#6b7280"/><text x="430" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS (given)</text>
+<rect x="20" y="56" width="360" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">FIRST TONE (given)</text>
+<rect x="20" y="140" width="360" height="24" fill="#2f9e78"/><text x="90" y="157.0" fill="#fff" font-weight="bold" font-size="14">A  SECOND TONE: 220 plus beat</text>
+<rect x="20" y="290" width="360" height="24" fill="#2f9e78"/><text x="90" y="307.0" fill="#fff" font-weight="bold" font-size="14">B  ADD the two, then make room</text>
+<rect x="400" y="290" width="340" height="24" fill="#6b7280"/><text x="430" y="307.0" fill="#fff" font-weight="bold" font-size="14">VOLUME KNOB (given)</text>
+<rect x="20" y="400" width="360" height="24" fill="#2f9e78"/><text x="90" y="417.0" fill="#fff" font-weight="bold" font-size="14">C  VOLUME: multiply, then both ears</text>
+<rect x="20" y="490" width="360" height="24" fill="#6b7280"/><text x="130" y="507.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<path d="M413.5 347 C413.5 361 413.5 342 413.5 356" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M413.5 377 C413.5 391 413.5 372 413.5 386" fill="none" stroke="#555" stroke-width="1.4"/>
+<text x="412" y="106" fill="#333">beat</text>
+<rect x="470" y="92" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="489.7" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="470.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="470.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="679" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="679.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="679.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="412" y="140" fill="#333">volume</text>
+<rect x="470" y="126" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="509.4" y="128" width="4" height="16" fill="#2f9e78"/>
+<rect x="470.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="470.5" y="144.5" width="6" height="3" fill="#444"/>
+<rect x="679" y="126" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="679.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="679.5" y="145.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="92" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="107">osc~ 220</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="91.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="410" y="326" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="415" y="341">r volume</text>
+<rect x="410.5" y="345.5" width="6" height="3" fill="#444"/>
+<rect x="410" y="356" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="415" y="371">pack f 20</text>
+<rect x="410.5" y="354.5" width="6" height="3" fill="#444"/>
+<rect x="479.5" y="354.5" width="6" height="3" fill="#444"/>
+<rect x="410.5" y="375.5" width="6" height="3" fill="#444"/>
+<rect x="410" y="386" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="415" y="401">line~</text>
+<rect x="410.5" y="384.5" width="6" height="3" fill="#444"/>
+<rect x="449.5" y="384.5" width="6" height="3" fill="#444"/>
+<rect x="410.5" y="405.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="526" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="541">pd output</text>
+<rect x="30.5" y="524.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="524.5" width="6" height="3" fill="#444"/>
+<text x="402" y="190" fill="#333">A hint: [r beat] gives you the gap. [+ 220]</text>
+<text x="402" y="205" fill="#333">turns the gap into a frequency. Think about</text>
+<text x="402" y="220" fill="#333">which inlet the gap has to arrive in.</text>
+<text x="402" y="444" fill="#333">B hint: each tone reaches 1 at its loudest.</text>
+<text x="402" y="459" fill="#333">What is the biggest number you can get when</text>
+<text x="402" y="474" fill="#333">you add them?</text>
+</svg>

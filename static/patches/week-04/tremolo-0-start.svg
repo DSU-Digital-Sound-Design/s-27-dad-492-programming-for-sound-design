@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 800" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="1080" height="800" fill="#ffffff"/>
+<rect x="20" y="10" width="1040" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">TREMOLO    0  start</text>
+<rect x="20" y="56" width="270" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="20" y="700" width="270" height="24" fill="#6b7280"/><text x="130" y="717.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<rect x="680" y="56" width="380" height="24" fill="#6b7280"/><text x="710" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS (given)</text>
+<rect x="310" y="56" width="350" height="24" fill="#2f9e78"/><text x="340" y="73.0" fill="#fff" font-weight="bold" font-size="14">1  LFO: a slow sine, -1 to 1</text>
+<rect x="310" y="205" width="350" height="24" fill="#2f9e78"/><text x="340" y="222.0" fill="#fff" font-weight="bold" font-size="14">2  SCALE: turn -1..1 into 0..1</text>
+<rect x="20" y="590" width="270" height="24" fill="#2f9e78"/><text x="50" y="607.0" fill="#fff" font-weight="bold" font-size="14">3  MULTIPLY: audio x gain</text>
+<rect x="310" y="354" width="350" height="24" fill="#2f9e78"/><text x="340" y="371.0" fill="#fff" font-weight="bold" font-size="14">4  DEPTH: gain = 1 - depth x LFO</text>
+<rect x="680" y="354" width="380" height="24" fill="#2f9e78"/><text x="710" y="371.0" fill="#fff" font-weight="bold" font-size="14">5  SMOOTH: no clicks on the depth knob</text>
+<rect x="680" y="464" width="380" height="24" fill="#2f9e78"/><text x="710" y="481.0" fill="#fff" font-weight="bold" font-size="14">6  AUTOPAN: the right side moves opposite</text>
+<path d="M483.5 169 C483.5 183 483.5 164 483.5 178" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M483.5 198 C483.5 212 594.5 164 594.5 178" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M483.5 318 C483.5 332 483.5 313 483.5 327" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M483.5 347 C483.5 361 594.5 313 594.5 327" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M483.5 541 C483.5 555 483.5 536 483.5 550" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M483.5 570 C483.5 584 594.5 536 594.5 550" fill="none" stroke="#555" stroke-width="1.4"/>
+<rect x="30" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="107">test sound</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="128" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="143">pd source</text>
+<rect x="30.5" y="147.5" width="6" height="3" fill="#444"/>
+<text x="152" y="102" fill="#333">Outside a DAW,</text>
+<text x="152" y="117" fill="#333">this is your mic.</text>
+<text x="152" y="132" fill="#333">Wear headphones.</text>
+<rect x="30" y="736" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="751">pd output</text>
+<rect x="30.5" y="734.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="734.5" width="6" height="3" fill="#444"/>
+<text x="692" y="106" fill="#333">rate</text>
+<rect x="750" y="92" width="200" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="788.4120603015075" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="958" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="958.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="958.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="692" y="140" fill="#333">depth</text>
+<rect x="750" y="126" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="848.5" y="128" width="4" height="16" fill="#2f9e78"/>
+<rect x="750.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="750.5" y="144.5" width="6" height="3" fill="#444"/>
+<rect x="959" y="126" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="959.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="959.5" y="145.5" width="6" height="3" fill="#444"/>
+<text x="692" y="174" fill="#333">In a DAW, add parameters named rate and depth in</text>
+<text x="692" y="189" fill="#333">the sidebar.</text>
+<rect x="480" y="148" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="485" y="163">pd see</text>
+<rect x="480.5" y="146.5" width="6" height="3" fill="#444"/>
+<rect x="480.5" y="167.5" width="6" height="3" fill="#444"/>
+<rect x="480" y="178" width="101" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="480.0" y="180" width="4" height="16" fill="#2f9e78"/>
+<rect x="480.5" y="176.5" width="6" height="3" fill="#444"/>
+<rect x="480.5" y="196.5" width="6" height="3" fill="#444"/>
+<rect x="591" y="178" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="591.5" y="176.5" width="6" height="3" fill="#444"/>
+<rect x="591.5" y="197.5" width="6" height="3" fill="#444"/>
+<rect x="480" y="297" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="485" y="312">pd see</text>
+<rect x="480.5" y="295.5" width="6" height="3" fill="#444"/>
+<rect x="480.5" y="316.5" width="6" height="3" fill="#444"/>
+<rect x="480" y="327" width="101" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="480.0" y="329" width="4" height="16" fill="#2f9e78"/>
+<rect x="480.5" y="325.5" width="6" height="3" fill="#444"/>
+<rect x="480.5" y="345.5" width="6" height="3" fill="#444"/>
+<rect x="591" y="327" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="591.5" y="325.5" width="6" height="3" fill="#444"/>
+<rect x="591.5" y="346.5" width="6" height="3" fill="#444"/>
+<rect x="480" y="520" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="485" y="535">pd see</text>
+<rect x="480.5" y="518.5" width="6" height="3" fill="#444"/>
+<rect x="480.5" y="539.5" width="6" height="3" fill="#444"/>
+<rect x="480" y="550" width="101" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="480.0" y="552" width="4" height="16" fill="#2f9e78"/>
+<rect x="480.5" y="548.5" width="6" height="3" fill="#444"/>
+<rect x="480.5" y="568.5" width="6" height="3" fill="#444"/>
+<rect x="591" y="550" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="591.5" y="548.5" width="6" height="3" fill="#444"/>
+<rect x="591.5" y="569.5" width="6" height="3" fill="#444"/>
+</svg>

@@ -63,11 +63,11 @@ Each one is exported as a standalone plugin that anyone can load.
 {{< slide-columns >}}
 {{< slide-column title="Run the patch in plugdata" >}}
 - Every object and library works
-- Knobs reach the DAW through `[param]`
+- Knobs reach the DAW by name
 - Whoever uses it also needs plugdata
 {{< /slide-column >}}
 {{< slide-column title="Compile it with Heavy" >}}
-- Exports a real VST3, AU, or CLAP
+- Exports a real VST3 or CLAP
 - Only some Pd vanilla objects are supported
 - Turn on **Compiled Mode** to see which
 {{< /slide-column >}}

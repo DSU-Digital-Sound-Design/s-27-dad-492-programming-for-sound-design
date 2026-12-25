@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 725" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="1080" height="725" fill="#ffffff"/>
+<rect x="20" y="10" width="1040" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">TREMOLO DEMO    play it, nothing to build</text>
+<rect x="20" y="632" width="1040" height="24" fill="#6b7280"/><text x="50" y="649.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT    one panel on at a time</text>
+<rect x="20" y="56" width="510" height="24" fill="#2f9e78"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">1  An LFO you can watch and hear</text>
+<rect x="550" y="56" width="510" height="24" fill="#2f9e78"/><text x="580" y="73.0" fill="#fff" font-weight="bold" font-size="14">2  What if you skip the scaling?</text>
+<rect x="20" y="340" width="510" height="24" fill="#2f9e78"/><text x="50" y="357.0" fill="#fff" font-weight="bold" font-size="14">3  Depth: how far the gain drops</text>
+<rect x="550" y="340" width="510" height="24" fill="#2f9e78"/><text x="580" y="357.0" fill="#fff" font-weight="bold" font-size="14">4  Speed it up until it stops being a tremolo</text>
+<path d="M33.5 683 C33.5 697 153.5 678 153.5 692" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 683 C33.5 697 222.5 678 222.5 692" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 112 C33.5 126 33.5 108 33.5 122" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M33.5 143 C33.5 157 33.5 138 33.5 152" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M33.5 173 C33.5 187 56.5 264 56.5 278" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 299 C33.5 313 33.5 292 33.5 306" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 112 C153.5 126 362.5 78 362.5 92" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M303.5 171 C303.5 185 303.5 166 303.5 180" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M303.5 200 C303.5 214 414.5 166 414.5 180" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M153.5 112 C153.5 126 153.5 108 153.5 122" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M153.5 143 C153.5 157 153.5 144 153.5 158" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 179 C153.5 193 153.5 173 153.5 187" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 208 C153.5 222 153.5 202 153.5 216" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 237 C153.5 251 153.5 230 153.5 244" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 143 C153.5 157 303.5 136 303.5 150" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 265 C153.5 279 33.5 264 33.5 278" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M563.5 112 C563.5 126 563.5 108 563.5 122" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M563.5 143 C563.5 157 563.5 138 563.5 152" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M563.5 173 C563.5 187 586.5 270 586.5 284" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M563.5 305 C563.5 319 563.5 298 563.5 312" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M833.5 243 C833.5 257 833.5 238 833.5 252" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M833.5 272 C833.5 286 944.5 238 944.5 252" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M693.5 112 C693.5 126 783.5 108 783.5 122" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M783.5 143 C783.5 157 783.5 136 783.5 150" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M783.5 171 C783.5 185 725.5 168 725.5 182" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M693.5 112 C693.5 126 883.5 108 883.5 122" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M883.5 143 C883.5 157 725.5 198 725.5 212" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M693.5 151 C693.5 165 693.5 168 693.5 182" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 203 C693.5 217 693.5 198 693.5 212" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 233 C693.5 247 666.5 226 666.5 240" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M693.5 233 C693.5 247 833.5 208 833.5 222" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M608.5 211 C608.5 225 643.5 226 643.5 240" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M643.5 261 C643.5 275 643.5 254 643.5 268" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M643.5 289 C643.5 303 563.5 270 563.5 284" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 396 C33.5 410 33.5 392 33.5 406" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M33.5 427 C33.5 441 33.5 422 33.5 436" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M33.5 457 C33.5 471 56.5 560 56.5 574" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 595 C33.5 609 33.5 588 33.5 602" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 396 C153.5 410 362.5 362 362.5 376" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M383.5 589 C383.5 603 383.5 584 383.5 598" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M383.5 618 C383.5 632 454.5 584 454.5 598" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M283.5 427 C283.5 441 283.5 420 283.5 434" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M283.5 455 C283.5 469 283.5 448 283.5 462" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M283.5 483 C283.5 497 283.5 470 283.5 484" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M283.5 505 C283.5 519 283.5 496 283.5 510" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M283.5 531 C283.5 545 283.5 522 283.5 536" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M283.5 557 C283.5 571 176.5 548 176.5 562" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 396 C153.5 410 306.5 470 306.5 484" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M283.5 557 C283.5 571 383.5 554 383.5 568" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 501 C153.5 515 153.5 496 153.5 510" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 531 C153.5 545 153.5 548 153.5 562" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M153.5 583 C153.5 597 33.5 560 33.5 574" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M563.5 396 C563.5 410 563.5 392 563.5 406" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M563.5 427 C563.5 441 563.5 422 563.5 436" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M563.5 457 C563.5 471 586.5 554 586.5 568" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M563.5 589 C563.5 603 563.5 582 563.5 596" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M683.5 396 C683.5 410 892.5 362 892.5 376" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M683.5 396 C683.5 410 803.5 392 803.5 406" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M803.5 427 C803.5 441 803.5 420 803.5 434" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M803.5 455 C803.5 469 803.5 448 803.5 462" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M803.5 483 C803.5 497 706.5 486 706.5 500" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M683.5 483 C683.5 497 683.5 486 683.5 500" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M683.5 521 C683.5 535 683.5 516 683.5 530" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M683.5 551 C683.5 565 563.5 554 563.5 568" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<rect x="30" y="662" width="90" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="677">catch~ demo</text>
+<rect x="30.5" y="681.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="692" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="707">pd output</text>
+<rect x="150.5" y="690.5" width="6" height="3" fill="#444"/>
+<rect x="219.5" y="690.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="107">on</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="122" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="137">pack f 20</text>
+<rect x="30.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="141.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="152" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="167">line~</text>
+<rect x="30.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="69.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="171.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="278" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="293">*~</text>
+<rect x="30.5" y="276.5" width="6" height="3" fill="#444"/>
+<rect x="53.5" y="276.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="297.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="306" width="90" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="321">throw~ demo</text>
+<rect x="30.5" y="304.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="92" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="167.9090909090909" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="150.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="359" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="359.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="359.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="427" y="106" fill="#333">rate</text>
+<rect x="150" y="122" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="137">osc~ 1</text>
+<rect x="150.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="197.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="141.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="158" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="173">*~ 80</text>
+<rect x="150.5" y="156.5" width="6" height="3" fill="#444"/>
+<rect x="189.5" y="156.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="177.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="187" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="202">+~ 330</text>
+<rect x="150.5" y="185.5" width="6" height="3" fill="#444"/>
+<rect x="197.5" y="185.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="206.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="216" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="231">osc~ 330</text>
+<rect x="150.5" y="214.5" width="6" height="3" fill="#444"/>
+<rect x="211.5" y="214.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="235.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="244" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="259">*~ 0.2</text>
+<rect x="150.5" y="242.5" width="6" height="3" fill="#444"/>
+<rect x="197.5" y="242.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="263.5" width="6" height="3" fill="#444"/>
+<rect x="300" y="150" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="305" y="165">pd see</text>
+<rect x="300.5" y="148.5" width="6" height="3" fill="#444"/>
+<rect x="300.5" y="169.5" width="6" height="3" fill="#444"/>
+<rect x="300" y="180" width="101" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="300.0" y="182" width="4" height="16" fill="#2f9e78"/>
+<rect x="300.5" y="178.5" width="6" height="3" fill="#444"/>
+<rect x="300.5" y="198.5" width="6" height="3" fill="#444"/>
+<rect x="411" y="180" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="411.5" y="178.5" width="6" height="3" fill="#444"/>
+<rect x="411.5" y="199.5" width="6" height="3" fill="#444"/>
+<text x="302" y="229" fill="#333">Same LFO, moving pitch.</text>
+<text x="302" y="244" fill="#333">Vibrato.</text>
+<rect x="560" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="588" y="107">on</text>
+<rect x="560.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="122" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="137">pack f 20</text>
+<rect x="560.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="629.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="141.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="152" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="167">line~</text>
+<rect x="560.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="599.5" y="150.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="171.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="284" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="299">*~</text>
+<rect x="560.5" y="282.5" width="6" height="3" fill="#444"/>
+<rect x="583.5" y="282.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="303.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="312" width="90" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="327">throw~ demo</text>
+<rect x="560.5" y="310.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="718" y="107">scale to 0..1</text>
+<rect x="690.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="130" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="145">osc~ 1</text>
+<rect x="690.5" y="128.5" width="6" height="3" fill="#444"/>
+<rect x="737.5" y="128.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="149.5" width="6" height="3" fill="#444"/>
+<rect x="780" y="122" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="785" y="137">* -0.5</text>
+<rect x="780.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="827.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="780.5" y="141.5" width="6" height="3" fill="#444"/>
+<rect x="780" y="150" width="32" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="785" y="165">+ 1</text>
+<rect x="780.5" y="148.5" width="6" height="3" fill="#444"/>
+<rect x="805.5" y="148.5" width="6" height="3" fill="#444"/>
+<rect x="780.5" y="169.5" width="6" height="3" fill="#444"/>
+<rect x="880" y="122" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="885" y="137">* 0.5</text>
+<rect x="880.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="919.5" y="120.5" width="6" height="3" fill="#444"/>
+<rect x="880.5" y="141.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="182" width="39" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="197">*~ 1</text>
+<rect x="690.5" y="180.5" width="6" height="3" fill="#444"/>
+<rect x="722.5" y="180.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="201.5" width="6" height="3" fill="#444"/>
+<rect x="690" y="212" width="39" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="695" y="227">+~ 0</text>
+<rect x="690.5" y="210.5" width="6" height="3" fill="#444"/>
+<rect x="722.5" y="210.5" width="6" height="3" fill="#444"/>
+<rect x="690.5" y="231.5" width="6" height="3" fill="#444"/>
+<rect x="830" y="222" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="835" y="237">pd see</text>
+<rect x="830.5" y="220.5" width="6" height="3" fill="#444"/>
+<rect x="830.5" y="241.5" width="6" height="3" fill="#444"/>
+<rect x="830" y="252" width="101" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="830.0" y="254" width="4" height="16" fill="#2f9e78"/>
+<rect x="830.5" y="250.5" width="6" height="3" fill="#444"/>
+<rect x="830.5" y="270.5" width="6" height="3" fill="#444"/>
+<rect x="941" y="252" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="941.5" y="250.5" width="6" height="3" fill="#444"/>
+<rect x="941.5" y="271.5" width="6" height="3" fill="#444"/>
+<rect x="605" y="190" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="610" y="205">osc~ 330</text>
+<rect x="605.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="666.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="605.5" y="209.5" width="6" height="3" fill="#444"/>
+<rect x="640" y="240" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="645" y="255">*~</text>
+<rect x="640.5" y="238.5" width="6" height="3" fill="#444"/>
+<rect x="663.5" y="238.5" width="6" height="3" fill="#444"/>
+<rect x="640.5" y="259.5" width="6" height="3" fill="#444"/>
+<rect x="640" y="268" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="645" y="283">*~ 0.3</text>
+<rect x="640.5" y="266.5" width="6" height="3" fill="#444"/>
+<rect x="687.5" y="266.5" width="6" height="3" fill="#444"/>
+<rect x="640.5" y="287.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="376" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="391">on</text>
+<rect x="30.5" y="374.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="394.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="406" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="421">pack f 20</text>
+<rect x="30.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="425.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="436" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="451">line~</text>
+<rect x="30.5" y="434.5" width="6" height="3" fill="#444"/>
+<rect x="69.5" y="434.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="455.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="574" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="589">*~</text>
+<rect x="30.5" y="572.5" width="6" height="3" fill="#444"/>
+<rect x="53.5" y="572.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="593.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="602" width="90" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="617">throw~ demo</text>
+<rect x="30.5" y="600.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="376" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="248.5" y="378" width="4" height="16" fill="#2f9e78"/>
+<rect x="150.5" y="374.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="394.5" width="6" height="3" fill="#444"/>
+<rect x="359" y="376" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="359.5" y="374.5" width="6" height="3" fill="#444"/>
+<rect x="359.5" y="395.5" width="6" height="3" fill="#444"/>
+<text x="427" y="390" fill="#333">depth</text>
+<rect x="280" y="406" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="285" y="421">osc~ 4</text>
+<rect x="280.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="327.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="280.5" y="425.5" width="6" height="3" fill="#444"/>
+<rect x="280" y="434" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="285" y="449">*~ 0.5</text>
+<rect x="280.5" y="432.5" width="6" height="3" fill="#444"/>
+<rect x="327.5" y="432.5" width="6" height="3" fill="#444"/>
+<rect x="280.5" y="453.5" width="6" height="3" fill="#444"/>
+<rect x="280" y="462" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="285" y="477">+~ 0.5</text>
+<rect x="280.5" y="460.5" width="6" height="3" fill="#444"/>
+<rect x="327.5" y="460.5" width="6" height="3" fill="#444"/>
+<rect x="280.5" y="481.5" width="6" height="3" fill="#444"/>
+<rect x="280" y="484" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="285" y="499">*~</text>
+<rect x="280.5" y="482.5" width="6" height="3" fill="#444"/>
+<rect x="303.5" y="482.5" width="6" height="3" fill="#444"/>
+<rect x="280.5" y="503.5" width="6" height="3" fill="#444"/>
+<rect x="280" y="510" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="285" y="525">*~ -1</text>
+<rect x="280.5" y="508.5" width="6" height="3" fill="#444"/>
+<rect x="319.5" y="508.5" width="6" height="3" fill="#444"/>
+<rect x="280.5" y="529.5" width="6" height="3" fill="#444"/>
+<rect x="280" y="536" width="39" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="285" y="551">+~ 1</text>
+<rect x="280.5" y="534.5" width="6" height="3" fill="#444"/>
+<rect x="312.5" y="534.5" width="6" height="3" fill="#444"/>
+<rect x="280.5" y="555.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="480" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="495">osc~ 330</text>
+<rect x="150.5" y="478.5" width="6" height="3" fill="#444"/>
+<rect x="211.5" y="478.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="499.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="510" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="525">*~ 0.3</text>
+<rect x="150.5" y="508.5" width="6" height="3" fill="#444"/>
+<rect x="197.5" y="508.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="529.5" width="6" height="3" fill="#444"/>
+<rect x="150" y="562" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="155" y="577">*~</text>
+<rect x="150.5" y="560.5" width="6" height="3" fill="#444"/>
+<rect x="173.5" y="560.5" width="6" height="3" fill="#444"/>
+<rect x="150.5" y="581.5" width="6" height="3" fill="#444"/>
+<rect x="380" y="568" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="385" y="583">pd see</text>
+<rect x="380.5" y="566.5" width="6" height="3" fill="#444"/>
+<rect x="380.5" y="587.5" width="6" height="3" fill="#444"/>
+<rect x="380" y="598" width="61" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="380.0" y="600" width="4" height="16" fill="#2f9e78"/>
+<rect x="380.5" y="596.5" width="6" height="3" fill="#444"/>
+<rect x="380.5" y="616.5" width="6" height="3" fill="#444"/>
+<rect x="451" y="598" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="451.5" y="596.5" width="6" height="3" fill="#444"/>
+<rect x="451.5" y="617.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="376" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="588" y="391">on</text>
+<rect x="560.5" y="374.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="394.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="406" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="421">pack f 20</text>
+<rect x="560.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="629.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="425.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="436" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="451">line~</text>
+<rect x="560.5" y="434.5" width="6" height="3" fill="#444"/>
+<rect x="599.5" y="434.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="455.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="568" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="583">*~</text>
+<rect x="560.5" y="566.5" width="6" height="3" fill="#444"/>
+<rect x="583.5" y="566.5" width="6" height="3" fill="#444"/>
+<rect x="560.5" y="587.5" width="6" height="3" fill="#444"/>
+<rect x="560" y="596" width="90" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="565" y="611">throw~ demo</text>
+<rect x="560.5" y="594.5" width="6" height="3" fill="#444"/>
+<rect x="680" y="376" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="682.955" y="378" width="4" height="16" fill="#2f9e78"/>
+<rect x="680.5" y="374.5" width="6" height="3" fill="#444"/>
+<rect x="680.5" y="394.5" width="6" height="3" fill="#444"/>
+<rect x="889" y="376" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="889.5" y="374.5" width="6" height="3" fill="#444"/>
+<rect x="889.5" y="395.5" width="6" height="3" fill="#444"/>
+<text x="957" y="390" fill="#333">rate</text>
+<rect x="800" y="406" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="805" y="421">osc~ 4</text>
+<rect x="800.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="847.5" y="404.5" width="6" height="3" fill="#444"/>
+<rect x="800.5" y="425.5" width="6" height="3" fill="#444"/>
+<rect x="800" y="434" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="805" y="449">*~ 0.5</text>
+<rect x="800.5" y="432.5" width="6" height="3" fill="#444"/>
+<rect x="847.5" y="432.5" width="6" height="3" fill="#444"/>
+<rect x="800.5" y="453.5" width="6" height="3" fill="#444"/>
+<rect x="800" y="462" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="805" y="477">+~ 0.5</text>
+<rect x="800.5" y="460.5" width="6" height="3" fill="#444"/>
+<rect x="847.5" y="460.5" width="6" height="3" fill="#444"/>
+<rect x="800.5" y="481.5" width="6" height="3" fill="#444"/>
+<rect x="680" y="462" width="68" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="685" y="477">osc~ 330</text>
+<rect x="680.5" y="460.5" width="6" height="3" fill="#444"/>
+<rect x="741.5" y="460.5" width="6" height="3" fill="#444"/>
+<rect x="680.5" y="481.5" width="6" height="3" fill="#444"/>
+<rect x="680" y="500" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="685" y="515">*~</text>
+<rect x="680.5" y="498.5" width="6" height="3" fill="#444"/>
+<rect x="703.5" y="498.5" width="6" height="3" fill="#444"/>
+<rect x="680.5" y="519.5" width="6" height="3" fill="#444"/>
+<rect x="680" y="530" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="685" y="545">*~ 0.3</text>
+<rect x="680.5" y="528.5" width="6" height="3" fill="#444"/>
+<rect x="727.5" y="528.5" width="6" height="3" fill="#444"/>
+<rect x="680.5" y="549.5" width="6" height="3" fill="#444"/>
+<text x="852" y="514" fill="#333">Above about 20 Hz you hear</text>
+<text x="852" y="529" fill="#333">new pitches, rate above and</text>
+<text x="852" y="544" fill="#333">below the tone.</text>
+</svg>

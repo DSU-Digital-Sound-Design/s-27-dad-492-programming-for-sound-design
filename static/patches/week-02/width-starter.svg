@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="900" height="610" fill="#ffffff"/>
+<rect x="20" y="10" width="860" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">WIDTH    assignment part B</text>
+<rect x="20" y="56" width="420" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="20" y="150" width="420" height="24" fill="#6b7280"/><text x="250" y="167.0" fill="#fff" font-weight="bold" font-size="14">MIDDLE, SIDE (given)</text>
+<rect x="460" y="56" width="420" height="24" fill="#6b7280"/><text x="490" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS (given)</text>
+<rect x="20" y="310" width="420" height="24" fill="#2f9e78"/><text x="250" y="327.0" fill="#fff" font-weight="bold" font-size="14">B1  SCALE THE SIDE</text>
+<rect x="20" y="400" width="420" height="24" fill="#2f9e78"/><text x="250" y="417.0" fill="#fff" font-weight="bold" font-size="14">B2  LEFT AND RIGHT</text>
+<rect x="20" y="510" width="420" height="24" fill="#6b7280"/><text x="250" y="527.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<path d="M43.5 113 C43.5 127 43.5 176 43.5 190" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M43.5 211 C43.5 225 43.5 206 43.5 220" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M163.5 113 C163.5 127 66.5 176 66.5 190" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M43.5 113 C43.5 127 183.5 176 183.5 190" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M183.5 211 C183.5 225 183.5 206 183.5 220" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M163.5 113 C163.5 127 206.5 176 206.5 190" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M473.5 147 C473.5 161 473.5 142 473.5 156" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M473.5 177 C473.5 191 473.5 172 473.5 186" fill="none" stroke="#555" stroke-width="1.4"/>
+<rect x="40" y="92" width="127" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="45" y="107">pd stereo-source</text>
+<rect x="40.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="160.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="200" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="228" y="107">test: same both sides</text>
+<rect x="200.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="200.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="200" y="116" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="228" y="131">test: different sides</text>
+<rect x="200.5" y="114.5" width="6" height="3" fill="#444"/>
+<rect x="200.5" y="134.5" width="6" height="3" fill="#444"/>
+<text x="472" y="244" fill="#333">Outside a DAW, this is your mic. Wear headphones.</text>
+<rect x="40" y="190" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="45" y="205">+~</text>
+<rect x="40.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="63.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="40.5" y="209.5" width="6" height="3" fill="#444"/>
+<rect x="40" y="220" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="45" y="235">*~ 0.5</text>
+<rect x="40.5" y="218.5" width="6" height="3" fill="#444"/>
+<rect x="87.5" y="218.5" width="6" height="3" fill="#444"/>
+<rect x="40.5" y="239.5" width="6" height="3" fill="#444"/>
+<rect x="180" y="190" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="185" y="205">-~</text>
+<rect x="180.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="203.5" y="188.5" width="6" height="3" fill="#444"/>
+<rect x="180.5" y="209.5" width="6" height="3" fill="#444"/>
+<rect x="180" y="220" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="185" y="235">*~ 0.5</text>
+<rect x="180.5" y="218.5" width="6" height="3" fill="#444"/>
+<rect x="227.5" y="218.5" width="6" height="3" fill="#444"/>
+<rect x="180.5" y="239.5" width="6" height="3" fill="#444"/>
+<text x="62" y="260" fill="#333">middle: what</text>
+<text x="62" y="275" fill="#333">both sides</text>
+<text x="62" y="290" fill="#333">share</text>
+<text x="242" y="264" fill="#333">side: what&#x27;s</text>
+<text x="242" y="279" fill="#333">different</text>
+<text x="472" y="106" fill="#333">width</text>
+<rect x="530" y="92" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="628.5" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="530.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="530.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="739" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="739.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="739.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="470" y="126" width="61" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="475" y="141">r width</text>
+<rect x="470.5" y="145.5" width="6" height="3" fill="#444"/>
+<rect x="470" y="156" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="475" y="171">pack f 20</text>
+<rect x="470.5" y="154.5" width="6" height="3" fill="#444"/>
+<rect x="539.5" y="154.5" width="6" height="3" fill="#444"/>
+<rect x="470.5" y="175.5" width="6" height="3" fill="#444"/>
+<rect x="470" y="186" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="475" y="201">line~</text>
+<rect x="470.5" y="184.5" width="6" height="3" fill="#444"/>
+<rect x="509.5" y="184.5" width="6" height="3" fill="#444"/>
+<rect x="470.5" y="205.5" width="6" height="3" fill="#444"/>
+<rect x="40" y="546" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="45" y="561">pd output</text>
+<rect x="40.5" y="544.5" width="6" height="3" fill="#444"/>
+<rect x="109.5" y="544.5" width="6" height="3" fill="#444"/>
+<text x="472" y="324" fill="#333">B2 hint: middle is (L + R) / 2 and side is</text>
+<text x="472" y="339" fill="#333">half of (L - R). Add them on paper. What&#x27;s</text>
+<text x="472" y="354" fill="#333">left? Now subtract them.</text>
+</svg>

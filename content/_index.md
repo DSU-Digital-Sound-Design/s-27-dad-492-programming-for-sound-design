@@ -12,5 +12,5 @@ Each week you build one of the standard plugins everyone uses: gain and pan,
 tremolo, filters and EQ, delay, chorus and flanger, distortion, compression,
 reverb, and a synthesizer. Along the way you learn how each one works on the
 inside. Three times during the semester you design a plugin of your own and
-export it with the Heavy compiler as a standalone VST3, AU, or CLAP that
+export it with the Heavy compiler as a standalone VST3 or CLAP that
 anyone can load.

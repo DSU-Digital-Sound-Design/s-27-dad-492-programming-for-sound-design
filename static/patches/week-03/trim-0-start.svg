@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 680" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="1080" height="680" fill="#ffffff"/>
+<rect x="20" y="10" width="1040" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">METER AND TRIM    0  start</text>
+<rect x="20" y="56" width="270" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="20" y="510" width="650" height="24" fill="#6b7280"/><text x="130" y="527.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<rect x="310" y="56" width="360" height="24" fill="#2f9e78"/><text x="340" y="73.0" fill="#fff" font-weight="bold" font-size="14">1  METER: how loud is it?</text>
+<rect x="310" y="190" width="360" height="24" fill="#2f9e78"/><text x="340" y="207.0" fill="#fff" font-weight="bold" font-size="14">2  TRIM: the gain knob from week 2</text>
+<rect x="310" y="348" width="360" height="24" fill="#2f9e78"/><text x="340" y="365.0" fill="#fff" font-weight="bold" font-size="14">4  SMOOTH: no jumps</text>
+<rect x="690" y="56" width="370" height="24" fill="#2f9e78"/><text x="720" y="73.0" fill="#fff" font-weight="bold" font-size="14">3  MATCH: trim = target - level</text>
+<path d="M33.5 149 C33.5 163 33.5 222 33.5 236" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M133.5 217 C133.5 231 56.5 222 56.5 236" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M363.5 567 C363.5 581 363.5 562 363.5 576" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M363.5 597 C363.5 611 363.5 594 363.5 608" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M363.5 597 C363.5 611 522.5 594 522.5 608" fill="none" stroke="#555" stroke-width="1.4"/>
+<rect x="30" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="107">test sound</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="128" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="143">pd source</text>
+<rect x="30.5" y="147.5" width="6" height="3" fill="#444"/>
+<text x="152" y="102" fill="#333">Outside a DAW,</text>
+<text x="152" y="117" fill="#333">this is your mic.</text>
+<text x="152" y="132" fill="#333">Wear headphones.</text>
+<rect x="30" y="546" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="561">pd output</text>
+<rect x="30.5" y="544.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="544.5" width="6" height="3" fill="#444"/>
+<text x="32" y="179" fill="#333">input</text>
+<rect x="90" y="165" width="121" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="207.0" y="167" width="4" height="16" fill="#2f9e78"/>
+<rect x="90.5" y="163.5" width="6" height="3" fill="#444"/>
+<rect x="90.5" y="183.5" width="6" height="3" fill="#444"/>
+<rect x="219" y="165" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="219.5" y="163.5" width="6" height="3" fill="#444"/>
+<rect x="219.5" y="184.5" width="6" height="3" fill="#444"/>
+<rect x="130" y="196" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="135" y="211">r inlevel</text>
+<rect x="130.5" y="215.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="236" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="251">*~</text>
+<rect x="30.5" y="234.5" width="6" height="3" fill="#444"/>
+<rect x="53.5" y="234.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="255.5" width="6" height="3" fill="#444"/>
+<text x="122" y="250" fill="#333">pretend it&#x27;s a quiet file</text>
+<rect x="360" y="546" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="365" y="561">env~ 4096</text>
+<rect x="360.5" y="544.5" width="6" height="3" fill="#444"/>
+<rect x="360.5" y="565.5" width="6" height="3" fill="#444"/>
+<rect x="360" y="576" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="365" y="591">- 100</text>
+<rect x="360.5" y="574.5" width="6" height="3" fill="#444"/>
+<rect x="399.5" y="574.5" width="6" height="3" fill="#444"/>
+<rect x="360.5" y="595.5" width="6" height="3" fill="#444"/>
+<rect x="360" y="608" width="151" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="360.0" y="610" width="4" height="16" fill="#2f9e78"/>
+<rect x="360.5" y="606.5" width="6" height="3" fill="#444"/>
+<rect x="360.5" y="626.5" width="6" height="3" fill="#444"/>
+<rect x="519" y="608" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="519.5" y="606.5" width="6" height="3" fill="#444"/>
+<rect x="519.5" y="627.5" width="6" height="3" fill="#444"/>
+<text x="583" y="622" fill="#333">dB</text>
+<text x="232" y="560" fill="#333">meter (given)</text>
+<text x="322" y="240" fill="#333">trim</text>
+<rect x="380" y="226" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="478.5" y="228" width="4" height="16" fill="#2f9e78"/>
+<rect x="380.5" y="224.5" width="6" height="3" fill="#444"/>
+<rect x="380.5" y="244.5" width="6" height="3" fill="#444"/>
+<rect x="589" y="226" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="589.5" y="224.5" width="6" height="3" fill="#444"/>
+<rect x="589.5" y="245.5" width="6" height="3" fill="#444"/>
+<text x="702" y="106" fill="#333">target</text>
+<rect x="760" y="92" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="868.35" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="760.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="760.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="969" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="969.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="969.5" y="111.5" width="6" height="3" fill="#444"/>
+<rect x="700" y="130" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="728" y="145">match</text>
+<circle cx="710" cy="140" r="8" fill="none" stroke="#444"/>
+<rect x="700.5" y="128.5" width="6" height="3" fill="#444"/>
+<rect x="700.5" y="148.5" width="6" height="3" fill="#444"/>
+</svg>

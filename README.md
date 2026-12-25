@@ -16,7 +16,7 @@ hugo server
 | Day-by-day plan | `content/schedule.md` (`## 1/20` starts a class day; tags are set in `hugo.toml`) |
 | Slide deck | `content/lectures/week-N/<name>/_index.md` |
 | Lab handout | `content/lectures/week-N/<name>.md` |
-| Starter patches (.pd) | `static/patches/`, linked with `{{< rel "patches/file.pd" >}}` |
+| Published patches (.pd) | `static/patches/week-NN/`, listed with `{{< patches dir="week-04" prefix="tremolo-" >}}`. Generated and released from the private instructor repo. This repo is public: no answers here |
 | Projects | `content/assignments/*.md` (rendered by the theme's projects layout) |
 | Resource links | `data/resources.yaml` |
 | Syllabus | `content/syllabus.md`; put the signed PDF at `static/syllabus.pdf` |

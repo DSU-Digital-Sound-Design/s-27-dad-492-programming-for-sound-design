@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="700" height="560" fill="#ffffff"/>
+<rect x="20" y="10" width="660" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">COLD INLET    assignment part A</text>
+<rect x="20" y="56" width="270" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="20" y="460" width="270" height="24" fill="#6b7280"/><text x="130" y="477.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<rect x="310" y="56" width="370" height="24" fill="#6b7280"/><text x="340" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS (given)</text>
+<rect x="310" y="170" width="370" height="24" fill="#2f9e78"/><text x="340" y="187.0" fill="#fff" font-weight="bold" font-size="14">A  FIX THIS: trim waits for gain</text>
+<path d="M333.5 227 C333.5 241 333.5 282 333.5 296" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M523.5 227 C523.5 241 356.5 282 356.5 296" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M333.5 317 C333.5 331 403.5 282 403.5 296" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M333.5 317 C333.5 331 333.5 320 333.5 334" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M333.5 355 C333.5 369 333.5 348 333.5 362" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M333.5 383 C333.5 397 333.5 376 333.5 390" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M333.5 411 C333.5 425 333.5 404 333.5 418" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M333.5 439 C333.5 453 66.5 416 66.5 430" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M33.5 149 C33.5 163 43.5 416 43.5 430" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M43.5 451 C43.5 465 33.5 482 33.5 496" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<path d="M43.5 451 C43.5 465 102.5 482 102.5 496" fill="none" stroke="#2f9e78" stroke-width="2.4"/>
+<rect x="30" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="107">test sound</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="128" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="143">pd source</text>
+<rect x="30.5" y="147.5" width="6" height="3" fill="#444"/>
+<text x="152" y="102" fill="#333">Outside a DAW,</text>
+<text x="152" y="117" fill="#333">this is your mic.</text>
+<text x="152" y="132" fill="#333">Wear headphones.</text>
+<rect x="30" y="496" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="511">pd output</text>
+<rect x="30.5" y="494.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="494.5" width="6" height="3" fill="#444"/>
+<text x="322" y="106" fill="#333">gain</text>
+<rect x="380" y="92" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="577.0" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="380.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="380.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="589" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="589.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="589.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="322" y="140" fill="#333">trim</text>
+<rect x="380" y="126" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="478.5" y="128" width="4" height="16" fill="#2f9e78"/>
+<rect x="380.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="380.5" y="144.5" width="6" height="3" fill="#444"/>
+<rect x="589" y="126" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="589.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="589.5" y="145.5" width="6" height="3" fill="#444"/>
+<rect x="330" y="206" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="335" y="221">r gain</text>
+<rect x="330.5" y="225.5" width="6" height="3" fill="#444"/>
+<rect x="520" y="206" width="54" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="525" y="221">r trim</text>
+<rect x="520.5" y="225.5" width="6" height="3" fill="#444"/>
+<rect x="330" y="296" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="335" y="311">+</text>
+<rect x="330.5" y="294.5" width="6" height="3" fill="#444"/>
+<rect x="353.5" y="294.5" width="6" height="3" fill="#444"/>
+<rect x="330.5" y="315.5" width="6" height="3" fill="#444"/>
+<rect x="400" y="296" width="59" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="400.5" y="294.5" width="6" height="3" fill="#444"/>
+<rect x="400.5" y="315.5" width="6" height="3" fill="#444"/>
+<text x="472" y="310" fill="#333">total, in dB</text>
+<rect x="330" y="334" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="335" y="349">+ 100</text>
+<rect x="330.5" y="332.5" width="6" height="3" fill="#444"/>
+<rect x="369.5" y="332.5" width="6" height="3" fill="#444"/>
+<rect x="330.5" y="353.5" width="6" height="3" fill="#444"/>
+<rect x="330" y="362" width="61" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="335" y="377">dbtorms</text>
+<rect x="330.5" y="360.5" width="6" height="3" fill="#444"/>
+<rect x="330.5" y="381.5" width="6" height="3" fill="#444"/>
+<rect x="330" y="390" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="335" y="405">pack f 20</text>
+<rect x="330.5" y="388.5" width="6" height="3" fill="#444"/>
+<rect x="399.5" y="388.5" width="6" height="3" fill="#444"/>
+<rect x="330.5" y="409.5" width="6" height="3" fill="#444"/>
+<rect x="330" y="418" width="46" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="335" y="433">line~</text>
+<rect x="330.5" y="416.5" width="6" height="3" fill="#444"/>
+<rect x="369.5" y="416.5" width="6" height="3" fill="#444"/>
+<rect x="330.5" y="437.5" width="6" height="3" fill="#444"/>
+<rect x="40" y="430" width="30" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="45" y="445">*~</text>
+<rect x="40.5" y="428.5" width="6" height="3" fill="#444"/>
+<rect x="63.5" y="428.5" width="6" height="3" fill="#444"/>
+<rect x="40.5" y="449.5" width="6" height="3" fill="#444"/>
+<text x="442" y="374" fill="#333">Move trim. The total doesn&#x27;t</text>
+<text x="442" y="389" fill="#333">change until you move gain.</text>
+<text x="442" y="404" fill="#333">You need two new objects.</text>
+</svg>

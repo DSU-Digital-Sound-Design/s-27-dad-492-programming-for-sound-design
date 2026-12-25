@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="900" height="690" fill="#ffffff"/>
+<rect x="20" y="10" width="860" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">RING MODULATOR    0  start</text>
+<rect x="20" y="56" width="270" height="24" fill="#6b7280"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">INPUT (given)</text>
+<rect x="310" y="600" width="270" height="24" fill="#6b7280"/><text x="420" y="617.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<rect x="520" y="56" width="360" height="24" fill="#6b7280"/><text x="550" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS (given)</text>
+<rect x="310" y="176" width="570" height="24" fill="#2f9e78"/><text x="340" y="193.0" fill="#fff" font-weight="bold" font-size="14">1  MULTIPLY: audio x full -1..1 sine</text>
+<rect x="310" y="336" width="570" height="24" fill="#2f9e78"/><text x="340" y="353.0" fill="#fff" font-weight="bold" font-size="14">2  MIX: dry x (1 - mix) + wet x mix</text>
+<rect x="30" y="92" width="20" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="58" y="107">test sound</text>
+<rect x="30.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="30.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="128" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="143">pd source</text>
+<rect x="30.5" y="147.5" width="6" height="3" fill="#444"/>
+<text x="152" y="102" fill="#333">Outside a DAW,</text>
+<text x="152" y="117" fill="#333">this is your mic.</text>
+<text x="152" y="132" fill="#333">Wear headphones.</text>
+<rect x="320" y="636" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="325" y="651">pd output</text>
+<rect x="320.5" y="634.5" width="6" height="3" fill="#444"/>
+<rect x="389.5" y="634.5" width="6" height="3" fill="#444"/>
+<text x="532" y="106" fill="#333">freq</text>
+<rect x="590" y="92" width="200" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="629.0430430430431" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="590.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="590.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="798" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="798.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="798.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="532" y="140" fill="#333">mix</text>
+<rect x="590" y="126" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="787.0" y="128" width="4" height="16" fill="#2f9e78"/>
+<rect x="590.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="590.5" y="144.5" width="6" height="3" fill="#444"/>
+<rect x="799" y="126" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="799.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="799.5" y="145.5" width="6" height="3" fill="#444"/>
+</svg>

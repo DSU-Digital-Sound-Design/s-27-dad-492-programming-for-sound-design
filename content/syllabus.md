@@ -73,10 +73,11 @@ Participation 20% · Plugin builds 30% · Projects 1 and 2 30% · Final project 
 
 - **Participation (20%)** — attendance, studio-day work, and feedback when
   classmates play their plugins.
-- **Plugin builds (30%)** — the plugins built in class each week, collected in
-  your [plugin portfolio](/assignments/plugin-portfolio/). Each one is graded
-  complete/incomplete: it loads, it makes sound, and its controls do what they
-  say.
+- **Plugin builds (30%)** — the plugin built in class each week plus a short
+  assignment on the same topic, collected in your
+  [plugin portfolio](/assignments/plugin-portfolio/). Each week is one entry,
+  graded complete/incomplete: the patches load, make sound, and their controls
+  do what they say. Project weeks have no assignment.
 - **Projects 1 and 2 (15% each)** — original plugins you design yourself. See
   [Project 1](/assignments/project-1-modulation/) and
   [Project 2](/assignments/project-2-hybrid/).

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" font-family="Menlo, Consolas, monospace" font-size="12">
+<rect width="760" height="530" fill="#ffffff"/>
+<rect x="20" y="10" width="720" height="32" fill="#1f2937"/><text x="50" y="31.0" fill="#fff" font-weight="bold" font-size="18">FIRST PATCH    0  start</text>
+<rect x="400" y="56" width="340" height="24" fill="#6b7280"/><text x="430" y="73.0" fill="#fff" font-weight="bold" font-size="14">CONTROLS (given)</text>
+<rect x="20" y="56" width="360" height="24" fill="#2f9e78"/><text x="50" y="73.0" fill="#fff" font-weight="bold" font-size="14">4  PITCH: a knob for the frequency</text>
+<rect x="20" y="140" width="360" height="24" fill="#2f9e78"/><text x="90" y="157.0" fill="#fff" font-weight="bold" font-size="14">1  TONE: a sine, turned down</text>
+<rect x="400" y="180" width="340" height="24" fill="#2f9e78"/><text x="430" y="197.0" fill="#fff" font-weight="bold" font-size="14">2  VOLUME: a knob for the multiply</text>
+<rect x="400" y="270" width="340" height="24" fill="#2f9e78"/><text x="430" y="287.0" fill="#fff" font-weight="bold" font-size="14">3  SMOOTH: glide to each new value</text>
+<rect x="20" y="435" width="360" height="24" fill="#6b7280"/><text x="130" y="452.0" fill="#fff" font-weight="bold" font-size="14">OUTPUT (given)</text>
+<text x="412" y="106" fill="#333">volume</text>
+<rect x="470" y="92" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="509.4" y="94" width="4" height="16" fill="#2f9e78"/>
+<rect x="470.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="470.5" y="110.5" width="6" height="3" fill="#444"/>
+<rect x="679" y="92" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="679.5" y="90.5" width="6" height="3" fill="#444"/>
+<rect x="679.5" y="111.5" width="6" height="3" fill="#444"/>
+<text x="412" y="140" fill="#333">freq</text>
+<rect x="470" y="126" width="201" height="20" rx="3" fill="#fafafa" stroke="#444"/>
+<rect x="493.64" y="128" width="4" height="16" fill="#2f9e78"/>
+<rect x="470.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="470.5" y="144.5" width="6" height="3" fill="#444"/>
+<rect x="679" y="126" width="52" height="21" rx="3" fill="#f6f6f6" stroke="#444"/>
+<rect x="679.5" y="124.5" width="6" height="3" fill="#444"/>
+<rect x="679.5" y="145.5" width="6" height="3" fill="#444"/>
+<rect x="30" y="471" width="76" height="21" rx="3" fill="#fafafa" stroke="#444"/>
+<text x="35" y="486">pd output</text>
+<rect x="30.5" y="469.5" width="6" height="3" fill="#444"/>
+<rect x="99.5" y="469.5" width="6" height="3" fill="#444"/>
+</svg>
